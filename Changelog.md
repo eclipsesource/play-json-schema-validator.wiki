@@ -1,0 +1,7 @@
+#ChangeLog
+
+## v0.6.0
+
+* Fixed [issue 15](https://github.com/eclipsesource/play-json-schema-validator/issues/15), which didn't allow relative refs and the alternation of the resolution scope
+* Added simple form of caching for already fetched schemas
+* Added `SchemaValidator#validate` signatures which take a URL that points to the schema to be validated with
