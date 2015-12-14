@@ -1,5 +1,9 @@
 #ChangeLog
 
+## v0.6.1
+* Sub-errors contain correct schema path information
+* $refs are not resolved eagerly anymore
+
 ## v0.6.0
 
 * Fixed [issue 15](https://github.com/eclipsesource/play-json-schema-validator/issues/15), which didn't allow relative refs and the alternation of the resolution scope
