@@ -1,5 +1,8 @@
 #ChangeLog
 
+## v0.6.2
+* Support for formats (#24)
+
 ## v0.6.1
 * Sub-errors contain correct schema path information
 * $refs are not resolved eagerly anymore
