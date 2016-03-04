@@ -1,5 +1,14 @@
 #ChangeLog
 
+## v0.6.4
+* Update to Scalaz 7.2
+* Fixed incorrect length computation of unicode string (#34)
+
+## v0.6.3
+* Removed obsolete dependencies
+* Enabled cross-version build for Scala 2.10
+* Fixed error message in case format validation failed
+
 ## v0.6.2
 * Support for formats (#24)
 
