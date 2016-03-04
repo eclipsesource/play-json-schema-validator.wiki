@@ -2,7 +2,7 @@
 
 ## v0.6.4
 * Update to Scalaz 7.2
-* Fixed incorrect length computation of unicode string (#34)
+* Fixed incorrect length computation of unicode string ([issue #34](https://github.com/eclipsesource/play-json-schema-validator/issues/34))
 
 ## v0.6.3
 * Removed obsolete dependencies
