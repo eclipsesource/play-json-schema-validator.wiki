@@ -1,5 +1,10 @@
 #ChangeLog
 
+## v0.7.0
+* Removed Unified validation library dependency
+* Play 2.5 compatibility
+* BigNum support for type 'integer'
+
 ## v0.6.5
 * Fixed error where valid arrays were returned with each element duplicated ([issue #40](https://github.com/eclipsesource/play-json-schema-validator/issues/40)
 * Improved error reporting if custom `Reads` fail during validation ([issue #39](https://github.com/eclipsesource/play-json-schema-validator/issues/39)
