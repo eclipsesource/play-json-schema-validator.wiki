@@ -1,6 +1,6 @@
 #ChangeLog
 
-## v0.8.8
+## v0.8.0
 * Support for custom references
 * Fixed issue #54
 
