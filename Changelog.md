@@ -1,5 +1,9 @@
 #ChangeLog
 
+## v0.8.8
+* Support for custom references
+* Fixed issue #54
+
 ## v0.7.0
 * Removed Unified validation library dependency
 * Play 2.5 compatibility
