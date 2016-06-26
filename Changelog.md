@@ -2,7 +2,7 @@
 
 ## v0.8.0
 * Support for custom references
-* Fixed issue #54
+* Fixed issue [#54](https://github.com/eclipsesource/play-json-schema-validator/issues/40)
 
 ## v0.7.0
 * Removed Unified validation library dependency
@@ -10,13 +10,13 @@
 * BigNum support for type 'integer'
 
 ## v0.6.5
-* Fixed error where valid arrays were returned with each element duplicated ([issue #40](https://github.com/eclipsesource/play-json-schema-validator/issues/40)
-* Improved error reporting if custom `Reads` fail during validation ([issue #39](https://github.com/eclipsesource/play-json-schema-validator/issues/39)
+* Fixed error where valid arrays were returned with each element duplicated ([#40](https://github.com/eclipsesource/play-json-schema-validator/issues/40))
+* Improved error reporting if custom `Reads` fail during validation ([#39](https://github.com/eclipsesource/play-json-schema-validator/issues/39))
 * Fixed composed error paths within `errors` property 
 
 ## v0.6.4
 * Update to Scalaz 7.2
-* Fixed incorrect length computation of unicode string ([issue #34](https://github.com/eclipsesource/play-json-schema-validator/issues/34))
+* Fixed incorrect length computation of unicode string ([#34](https://github.com/eclipsesource/play-json-schema-validator/issues/34))
 
 ## v0.6.3
 * Removed obsolete dependencies
