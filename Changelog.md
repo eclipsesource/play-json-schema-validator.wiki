@@ -1,5 +1,12 @@
 #ChangeLog
 
+## v0.8.2
+* Add issues test-suite of [ajv](https://github.com/epoberezkin/ajv) and implemented necessary fixes
+* Fixed issue [#65](https://github.com/eclipsesource/play-json-schema-validator/issues/65)
+
+## v0.8.1
+* Minor fix involving custom references
+
 ## v0.8.0
 * Support for custom references
 * Fixed issue [#54](https://github.com/eclipsesource/play-json-schema-validator/issues/40)
