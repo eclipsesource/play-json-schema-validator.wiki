@@ -2,6 +2,8 @@
 
 ## v0.8.2
 * Add issues test-suite of [ajv](https://github.com/epoberezkin/ajv) and implemented necessary fixes
+* Improvements for Reads/Writes, e.g. now respect `description` fields
+* Add `resolutionScope` property to error format if resolution scope has been altered during validation
 * Fixed issue [#65](https://github.com/eclipsesource/play-json-schema-validator/issues/65)
 
 ## v0.8.1
