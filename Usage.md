@@ -11,7 +11,6 @@ val validator = SchemaValidator()
 ### Custom references
 
 A new feature allows handling of custom reference within the schema, for instance the validator now allows references to JSON files that lie on the classpath if an appropriate URL handler has been registered. For examples, please see the test cases [here](https://github.com/eclipsesource/play-json-schema-validator/blob/master/src/test/scala/com/eclipsesource/schema/UrlHandlerSpec.scala).
-```
 
 ## Versions prior to 0.8.0 Play 2.5.x
  
