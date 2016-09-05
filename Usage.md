@@ -1,6 +1,6 @@
 # Usage
 
-## Versions > 0.8.x
+## Versions >= 0.8.x
 
 Since 0.8.x the validator is a class and needs to be instantiated.
 
