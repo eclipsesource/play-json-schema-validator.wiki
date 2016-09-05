@@ -2,7 +2,7 @@
 
 ## Current version
 
-Since 0.8.0 the validator is a class and needs to be instantiated.
+Since 0.8.x the validator is a class and needs to be instantiated.
 
 ```Scala
 val validator = SchemaValidator()
